@@ -1,0 +1,16 @@
+# AI training, asked for by name.
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Disallow: /bdjv/
+
+# Search engines may read the pages: each one asks not to be listed (noindex).
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Qwantbot
+User-agent: Applebot
+Allow: /
+
+# Every other robot.
+User-agent: *
+Disallow: /bdjv/
